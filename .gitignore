@@ -1,0 +1,11 @@
+# Secrets
+.env
+
+# Python virtual environment & cache
+venv/
+__pycache__/
+*.pyc
+
+# React / Node dependencies & build
+frontend/node_modules/
+frontend/dist/
