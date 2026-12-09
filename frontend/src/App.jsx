@@ -25,8 +25,9 @@ import {
 } from "lucide-react";
 import "./App.css";
 
-const API_BASE = "http://127.0.0.1:8000";
-const HISTORY_KEY = "gemini_clone_history_v1";
+// const API_BASE = "http://127.0.0.1:8000";
+// const HISTORY_KEY = "gemini_clone_history_v1";
+const API_BASE = import.meta.env.VITE_API_BASE || "[http://127.0.0.1:8000](http://127.0.0.1:8000)";
 
 function newSession() {
   return { id: Date.now().toString(), title: "New chat", messages: [] };
